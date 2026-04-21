@@ -14,7 +14,7 @@ FITBIT_API_BASE   = "https://api.fitbit.com/1/user/-"
 
 CLIENT_ID     = os.getenv("FITBIT_CLIENT_ID", "23VFGJ")
 CLIENT_SECRET = os.getenv("FITBIT_CLIENT_SECRET", "ac69eeb766f94c842aa7bc37be8b163c")
-REDIRECT_URI  = os.getenv("FITBIT_REDIRECT_URI", "http://localhost:5000/api/fitbit/callback")
+REDIRECT_URI  = os.getenv("FITBIT_REDIRECT_URI", "http://localhost:5001/api/fitbit/callback")
 
 SCOPES = "heartrate activity sleep profile"
 

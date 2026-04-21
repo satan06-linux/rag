@@ -22,7 +22,11 @@ export default function Dashboard() {
     try {
       const res = await api.get('/dashboard')
       setData(res.data)
-    } catch (e) { console.error(e) }
+    } catch (e) {
+      console.error(e)
+      // If 401, api.js interceptor handles redirect to /login automatically
+      // For other errors, just retry silently
+    }
     finally { setLoading(false) }
   }
 

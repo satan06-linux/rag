@@ -29,7 +29,7 @@ def detect_emotion_from_b64(b64_image: str):
         from deepface import DeepFace
         result   = DeepFace.analyze(frame, actions=["emotion"], enforce_detection=False)
         dominant = result[0]["dominant_emotion"]
-        confidence = result[0]["emotion"][dominant]
+        confidence = float(result[0]["emotion"][dominant])  # convert numpy float32 → Python float
         return dominant, round(confidence, 2)
 
     except ImportError:
